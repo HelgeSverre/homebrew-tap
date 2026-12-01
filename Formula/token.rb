@@ -1,20 +1,20 @@
 class Token < Formula
   desc "A fast, minimal multi-cursor text editor with syntax highlighting"
   homepage "https://token-editor.com"
-  version "0.7.0"
+  version "0.7.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/HelgeSverre/token/releases/download/v0.7.0/token-aarch64-apple-darwin.tar.xz"
-      sha256 "ee59a2f61046b9948511d6af0cb2991ae89a97b9fb6f1a365083b10fd46a089b"
+      url "https://github.com/HelgeSverre/token/releases/download/v0.7.1/token-aarch64-apple-darwin.tar.xz"
+      sha256 "e089916254fb370612dee2fd5284d3ad876694f7bda468be8d482779317d5223"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/HelgeSverre/token/releases/download/v0.7.0/token-x86_64-apple-darwin.tar.xz"
-      sha256 "0c97418b695a01c517b767ae5494610ba0ff445b7039a4c5927f667d08908dc0"
+      url "https://github.com/HelgeSverre/token/releases/download/v0.7.1/token-x86_64-apple-darwin.tar.xz"
+      sha256 "bae6667a4f21507bb0e598063c70e1aa2a8864d31c4ce20695194f6fb07ff208"
     end
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/HelgeSverre/token/releases/download/v0.7.0/token-x86_64-unknown-linux-gnu.tar.xz"
-    sha256 "d9b209d6baedc9bca81b42ec721812c2475a3bac62ea68a293112c05735bfc21"
+    url "https://github.com/HelgeSverre/token/releases/download/v0.7.1/token-x86_64-unknown-linux-gnu.tar.xz"
+    sha256 "107f63732d867413503ec0698f59724eef23d343f98682a3025e0803ebdfbdbb"
   end
   license "MIT"
 
