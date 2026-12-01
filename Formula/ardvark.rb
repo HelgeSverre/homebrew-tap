@@ -1,27 +1,27 @@
 class Ardvark < Formula
   desc "Crawler and indexer for ARD (Agentic Resource Discovery) ai-catalog.json documents"
   homepage "https://ardvark.no"
-  version "0.7.1"
+  version "0.8.0"
   license "MIT"
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/helgesverre/ardvark/releases/download/v0.7.1/ardvark-darwin-arm64"
-      sha256 "1c4c3faa2094bbcc4bd2511cd834cf5a80307686d5eb39c70ed0f12b2cfe25c4"
+      url "https://github.com/helgesverre/ardvark/releases/download/v0.8.0/ardvark-darwin-arm64"
+      sha256 "3245088b4468d273c2bb1e0bd085e69d18ed40c9d95c86abc834e128f5244311"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/helgesverre/ardvark/releases/download/v0.7.1/ardvark-darwin-amd64"
-      sha256 "f1dcdb85f0d0f4c42f68f33b246076e9f1a4f2c87843c94efc5aeade03c755c0"
+      url "https://github.com/helgesverre/ardvark/releases/download/v0.8.0/ardvark-darwin-amd64"
+      sha256 "6b3c52413c9360969b281f7d3c81befe76f9986d2e8939ad97dc4c89f56516b9"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/helgesverre/ardvark/releases/download/v0.7.1/ardvark-linux-arm64"
-      sha256 "a5cd809ca0cd77e812aea12ce312ba637c291597c0a6a1a43e5006b6634eaf51"
+      url "https://github.com/helgesverre/ardvark/releases/download/v0.8.0/ardvark-linux-arm64"
+      sha256 "10441bcc6e3d14e65ca256db8908288ed491b6b31509c37203d11b1973b9887a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/helgesverre/ardvark/releases/download/v0.7.1/ardvark-linux-amd64"
-      sha256 "645f3804249a399d3536a62bc6ee6ba7a009b2755bdbf9db77f2ffd6dee633bf"
+      url "https://github.com/helgesverre/ardvark/releases/download/v0.8.0/ardvark-linux-amd64"
+      sha256 "0ea775d982147536431564f079e3ffec5479c6a014c9d0232c6463a4401cc13d"
     end
   end
 
