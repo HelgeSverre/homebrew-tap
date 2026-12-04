@@ -1,25 +1,25 @@
 class Fedit < Formula
   desc "A small terminal text editor written in F#"
   homepage "https://github.com/HelgeSverre/fedit"
-  version "1.10.2"
+  version "1.10.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/HelgeSverre/fedit/releases/download/v1.10.2/fedit-aarch64-apple-darwin.tar.xz"
-      sha256 "4959db61a33ab13bc692ab8d6807bb75581e03c3058e622a6ccb11569cec4446"
+      url "https://github.com/HelgeSverre/fedit/releases/download/v1.10.3/fedit-aarch64-apple-darwin.tar.xz"
+      sha256 "ac63360efcd8b787b7c26a272b401be728e5717b229ff5d9dea403754f8c9033"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/HelgeSverre/fedit/releases/download/v1.10.2/fedit-x86_64-apple-darwin.tar.xz"
-      sha256 "1e2903ae7948bc73a64b0ab1c774add1e54c21eae3c2abf155ef6d4dee8dc341"
+      url "https://github.com/HelgeSverre/fedit/releases/download/v1.10.3/fedit-x86_64-apple-darwin.tar.xz"
+      sha256 "1e447669c5a3582686e1d5f0d477092fe71c373e19028ecad553d11aace30711"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/HelgeSverre/fedit/releases/download/v1.10.2/fedit-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "114b39add773b09866bf63b8620eb7b4e137d95b1ad41a7cccd1d70c1250f57c"
+      url "https://github.com/HelgeSverre/fedit/releases/download/v1.10.3/fedit-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "50c36a488d4d27c62902efb5490175dd35427bab9a17aff7ebb8124a90621dae"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/HelgeSverre/fedit/releases/download/v1.10.2/fedit-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "6c032bd49eed424ae2f352bd781b8c2ea1bad07369fabe1d86e593ff1e1f26cd"
+      url "https://github.com/HelgeSverre/fedit/releases/download/v1.10.3/fedit-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "3e87d5bd4bbb833e894dff8149a8ec7a992bb37e2121d24c1760526c399267bc"
     end
   end
   license "MIT"
