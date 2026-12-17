@@ -1,7 +1,7 @@
 cask "helge-terminal" do
-  version "0.7.2"
-  sha256 "33a8340ebbf5bc39d78c05d1096cec5383f2d463d7d30a136def292ef0140ad2"
-  url "https://github.com/HelgeSverre/terminal/releases/download/v0.7.2/HelgeTerminal-0.7.2-universal.zip"
+  version "0.7.3"
+  sha256 "3f129bf522d6f14f58c8124e629b3084bf555bec783e03b21900246f16518b7d"
+  url "https://github.com/HelgeSverre/terminal/releases/download/v0.7.3/HelgeTerminal-0.7.3-universal.zip"
   name "Helge Terminal"
   desc "Native terminal with split panes, Obel Mono, and Metal rendering"
   homepage "https://github.com/HelgeSverre/terminal"
