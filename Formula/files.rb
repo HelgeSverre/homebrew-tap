@@ -1,25 +1,25 @@
 class Files < Formula
   desc "Fast, git-aware directory tree for your terminal"
   homepage "https://github.com/HelgeSverre/files"
-  version "0.4.1"
+  version "0.4.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/HelgeSverre/files/releases/download/v0.4.1/files-macos-arm64.tar.gz"
-      sha256 "bd7c134ffe269ca53d54446c601060bacd0a2e4a57d8be9229a19a84cd4222db"
+      url "https://github.com/HelgeSverre/files/releases/download/v0.4.2/files-macos-arm64.tar.gz"
+      sha256 "9f127d9e904dc0c5a042450c9841666901935d355895ec34000c87cdb705f922"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/HelgeSverre/files/releases/download/v0.4.1/files-macos-x86_64.tar.gz"
-      sha256 "5c67865e44733af096419227b5d2b8124e778f446647c744c2729ac4eae56115"
+      url "https://github.com/HelgeSverre/files/releases/download/v0.4.2/files-macos-x86_64.tar.gz"
+      sha256 "9a6d6b3bfda178ed1b502de235bf3a64570871ab2f681b714951be08c91b1c76"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/HelgeSverre/files/releases/download/v0.4.1/files-linux-arm64.tar.gz"
-      sha256 "14ff5995cdc09011c28835c057813f4d777fdd69173179c4549baa8f59b09905"
+      url "https://github.com/HelgeSverre/files/releases/download/v0.4.2/files-linux-arm64.tar.gz"
+      sha256 "86919550152a00c88cca82f1fd81cb13849c35ddf7b5c7e2e5147819d1d6b984"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/HelgeSverre/files/releases/download/v0.4.1/files-linux-x86_64.tar.gz"
-      sha256 "5a443d8f072f332d02e7ee763e7010b08c27a8c93ee74cee46e9a2978b300136"
+      url "https://github.com/HelgeSverre/files/releases/download/v0.4.2/files-linux-x86_64.tar.gz"
+      sha256 "3602c287621711e490fad8dda131bc8da88d7019c5a4d433df140bfd81b0bb2e"
     end
   end
   license "MIT"
