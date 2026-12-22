@@ -1,25 +1,25 @@
 class Diskfull < Formula
   desc "Shows where your disk space went and what is safe to delete"
   homepage "https://github.com/HelgeSverre/diskfull"
-  version "0.1.2"
+  version "0.1.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/HelgeSverre/diskfull/releases/download/v0.1.2/diskfull-macos-arm64.tar.gz"
-      sha256 "541687535d8cea43e49279e249052d2c82560e3b7e4401e4fc14e42e87bfd6aa"
+      url "https://github.com/HelgeSverre/diskfull/releases/download/v0.1.3/diskfull-macos-arm64.tar.gz"
+      sha256 "2ae6282f66b9cbb3b5a3181064e00c9da15913287cd48c5810c0a81c60672b3d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/HelgeSverre/diskfull/releases/download/v0.1.2/diskfull-macos-x86_64.tar.gz"
-      sha256 "877218895ba93077a81239359fc1ee4ae8453422c8914f24fbb2c4f0e4317e52"
+      url "https://github.com/HelgeSverre/diskfull/releases/download/v0.1.3/diskfull-macos-x86_64.tar.gz"
+      sha256 "e9db019752752872c5c50f91b55bda2ebd3dc8e121ac20d7c44ef6b8435b7b85"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/HelgeSverre/diskfull/releases/download/v0.1.2/diskfull-linux-arm64.tar.gz"
-      sha256 "e2d3229b229eb7549bb1503da267d6a2ac3047b96ba9a35ab865c49f727e0eab"
+      url "https://github.com/HelgeSverre/diskfull/releases/download/v0.1.3/diskfull-linux-arm64.tar.gz"
+      sha256 "2a312ccead88b631c9016f8cbdcc9cd0dd6004e3d0aa6117b4f14c3eb7a89f77"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/HelgeSverre/diskfull/releases/download/v0.1.2/diskfull-linux-x86_64.tar.gz"
-      sha256 "50fc0e381327ff8da8dfa49270e3e82ee07c448a60e6666af1a0e8e8ee6a65a8"
+      url "https://github.com/HelgeSverre/diskfull/releases/download/v0.1.3/diskfull-linux-x86_64.tar.gz"
+      sha256 "2f64f272655054d6bc9241a206f5f0af94dea05f6125dcc416509fe77b971cc1"
     end
   end
   license "MIT"
