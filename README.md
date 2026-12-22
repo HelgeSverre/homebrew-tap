@@ -15,6 +15,7 @@ brew tap helgesverre/tap
 | [ardvark](https://ardvark.no) | Crawler and indexer for ARD (Agentic Resource Discovery) ai-catalog.json documents | `brew install helgesverre/tap/ardvark` |
 | [dbdump](https://github.com/helgesverre/dbdump) | Intelligent MySQL database dumping tool | `brew install helgesverre/tap/dbdump` |
 | [dev](https://github.com/HelgeSverre/dev) | Zero-setup command discovery and launcher for software projects | `brew install helgesverre/tap/dev` |
+| [diskfull](https://github.com/HelgeSverre/diskfull) | Shows where your disk space went and what is safe to delete | `brew install helgesverre/tap/diskfull` |
 | [fedit](https://github.com/HelgeSverre/fedit) | A small terminal text editor written in F# | `brew install helgesverre/tap/fedit` |
 | [files](https://github.com/HelgeSverre/files) | Fast, git-aware directory tree for your terminal | `brew install helgesverre/tap/files` |
 | [glue](https://getglue.dev) | Terminal-native coding agent | `brew install helgesverre/tap/glue` |
