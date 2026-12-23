@@ -1,6 +1,6 @@
 cask "helge-launcher" do
-  version "0.2.0"
-  sha256 "16aee6a25dc18e86dd1f4f39a0e515027b4f5b550cd9a8a237ef2f9fbe8b3d44"
+  version "0.3.0"
+  sha256 "a4fb9c63af8aa8f3858caba246e518ff5299b17a1762faa4483f47db65060f0e"
   url "https://github.com/HelgeSverre/helge-launcher/releases/download/v#{version}/HelgeLauncher-#{version}-universal.zip"
   name "Helge Launcher"
   desc "Keyboard launcher for apps, CleanShot, clipboard, snippets, 1Password and AI"
