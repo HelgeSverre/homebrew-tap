@@ -1,6 +1,6 @@
 cask "borderline" do
-  version "0.1.0"
-  sha256 "25edb599f76a4a64385a4e7a62de6153bdefbc06ac24d754846dde2a19828617"
+  version "0.1.1"
+  sha256 "19e463a4e8e2ec08d3f237a4a0bbaf33a91af36263a19a15dbc138b8fd806e8b"
   url "https://github.com/HelgeSverre/borderline/releases/download/v#{version}/Borderline-#{version}-universal.zip"
   name "Borderline"
   desc "Lightweight macOS menu bar utility for adding colored borders around windows"
