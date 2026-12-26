@@ -32,6 +32,7 @@ brew tap helgesverre/tap
 
 | Cask | Description | Install |
 |------|-------------|---------|
+| [borderline](https://github.com/HelgeSverre/borderline) | Lightweight macOS menu bar utility for adding colored borders around windows | `brew install --cask helgesverre/tap/borderline` |
 | [clickmore](https://github.com/HelgeSverre/clickmore) | Floating trigger that clicks multiple screen positions in sequence | `brew install --cask helgesverre/tap/clickmore` |
 | [fence](https://github.com/HelgeSverre/fence) | Desktop Markdown editor with live preview, built with Elm and Electron | `brew install --cask helgesverre/tap/fence` |
 | [helge-launcher](https://github.com/HelgeSverre/helge-launcher) | Keyboard launcher for apps, CleanShot, clipboard, snippets, 1Password and AI | `brew install --cask helgesverre/tap/helge-launcher` |
