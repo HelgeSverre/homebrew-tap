@@ -1,27 +1,27 @@
 class Jake < Formula
   desc "Modern command runner with dependency tracking, built with Zig"
   homepage "https://www.jakefile.dev/"
-  version "0.9.9"
+  version "0.10.0"
   license "MIT"
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/helgesverre/jake/releases/download/v0.9.9/jake-macos-aarch64"
-      sha256 "8d87940db157bab55e3eb04b979e0f48305bf8f201722b09dd15915103df64bc"
+      url "https://github.com/helgesverre/jake/releases/download/v0.10.0/jake-macos-aarch64"
+      sha256 "d773cb8d0c1b739aca17b3e72ae55371331192b6c11ae8e2fd735c5c1d5ff66c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/helgesverre/jake/releases/download/v0.9.9/jake-macos-x86_64"
-      sha256 "1b0fdbec192560e3963f22b46a7e3f8992f4afc7f9ecd0a1dfc3cb7c2f389597"
+      url "https://github.com/helgesverre/jake/releases/download/v0.10.0/jake-macos-x86_64"
+      sha256 "6a80b9ba2b9261d39ee37bf895b530dae7c178558027a1926be725d91aeb05e5"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/helgesverre/jake/releases/download/v0.9.9/jake-linux-aarch64"
-      sha256 "008dadd4f91dbab70bcc2f8bec9504f376feae722462f8702f4ac9e97a011634"
+      url "https://github.com/helgesverre/jake/releases/download/v0.10.0/jake-linux-aarch64"
+      sha256 "bf29e865a7d9f0e3a0a68edd219606f9f1d211e6a5696c7bc0a27553584bfe6b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/helgesverre/jake/releases/download/v0.9.9/jake-linux-x86_64"
-      sha256 "4a751259e0b953de6d77aac1e06ebe2f1620fc3b12710753055c7fa1cbe76fb2"
+      url "https://github.com/helgesverre/jake/releases/download/v0.10.0/jake-linux-x86_64"
+      sha256 "a0aa4cc99b70d3fa4610316ee6e27678fc88c73fee884666c5d5643cb07f092a"
     end
   end
 
