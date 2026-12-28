@@ -1,6 +1,6 @@
 cask "malm" do
-  version "0.2.0"
-  sha256 "ea53a5cdd3f987709f39c3cb91a741f82c9d4ee443579cc58ab82f8f7677352b"
+  version "0.3.0"
+  sha256 "7f24c92e88676b3992553ff7d2821dfe87ba4d8883ae840f0c424edeb60b03d1"
 
   url "https://github.com/HelgeSverre/malm/releases/download/v#{version}/Malm-v#{version}-arm64.zip"
   name "Malm"
