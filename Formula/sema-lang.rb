@@ -1,25 +1,25 @@
 class SemaLang < Formula
   desc "Sema — a Lisp dialect with first-class LLM primitives"
   homepage "https://sema-lang.com"
-  version "2.1.0"
+  version "2.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/sema-lisp/sema/releases/download/v2.1.0/sema-lang-aarch64-apple-darwin.tar.xz"
-      sha256 "42d356d233799669ff379e075174807ae9a2b19ea318e9ad6faae57edb5cb4d5"
+      url "https://github.com/sema-lisp/sema/releases/download/v2.2.0/sema-lang-aarch64-apple-darwin.tar.xz"
+      sha256 "b8f5e0b1256322e8adc8ae0a94d28c7c05d19c630814a72c02f142317dca5f2c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sema-lisp/sema/releases/download/v2.1.0/sema-lang-x86_64-apple-darwin.tar.xz"
-      sha256 "e84b18bf992d02638338f72ada51d50c3377a46dd1840cfe640b35539306c1dd"
+      url "https://github.com/sema-lisp/sema/releases/download/v2.2.0/sema-lang-x86_64-apple-darwin.tar.xz"
+      sha256 "712628957cdbaa7514b81233716dc540c78cca96e9bf19d5e5818fd98a4fcd59"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/sema-lisp/sema/releases/download/v2.1.0/sema-lang-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "464bb10dc7e47f2d3a32dd8f5084960f948e42239b64d05d7397b65eea563f8b"
+      url "https://github.com/sema-lisp/sema/releases/download/v2.2.0/sema-lang-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "35690668cc9d5a07c42073377b13b825d2f8ef217165769070e4cb6b548d9aa9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sema-lisp/sema/releases/download/v2.1.0/sema-lang-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "80ae0186f9fb87b30f732715bdc3e1a9bdf8bae1b75ac3c3eabfaa7ff6589618"
+      url "https://github.com/sema-lisp/sema/releases/download/v2.2.0/sema-lang-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "37a9e20106caf8f55940bf6d806fc8dbbc0550def5c49425c59c55e6ab2d0e03"
     end
   end
   license "MIT"
