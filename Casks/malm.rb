@@ -1,6 +1,6 @@
 cask "malm" do
-  version "0.5.3"
-  sha256 "f8e3a59f92cf4f9ae1f57f364e473c869895d07d33f53df4603a933eb81db784"
+  version "0.5.4"
+  sha256 "5cf541176aacd6eab12888adbc2d5a1221a6b7b8f913f3315fd7d4701532a24b"
 
   url "https://github.com/HelgeSverre/malm/releases/download/v#{version}/Malm-v#{version}-arm64.zip"
   name "Malm"
@@ -31,11 +31,8 @@ cask "malm" do
   ]
 
   caveats <<~EOS
-    Download Qwen4-35B-A3B (UD-IQ4_XS + vision, ~33 GB) before launching:
-      brew install hf
-      hf download unsloth/Qwen4-35B-A3B-GGUF \\
-        --include "UD-IQ4_XS/*.gguf" --include "mmproj-F16.gguf" \\
-        --local-dir "$HOME/Library/Application Support/Malm/models/Qwen4-35B-A3B"
+    Download Qwen4-35B-A3B (UD-IQ4_XS + vision + DFlash2, ~33 GB) before launching:
+      malm fetch
 
     Then launch Malm.app from Applications (`open -a Malm`), or run headless:
       malm serve --port 7420
