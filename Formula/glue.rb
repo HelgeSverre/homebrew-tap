@@ -1,13 +1,13 @@
 class Glue < Formula
   desc "Terminal-native coding agent"
   homepage "https://getglue.dev"
-  version "0.12.0"
+  version "0.13.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/HelgeSverre/glue/releases/download/v0.12.0/glue-macos-arm64.tar.gz"
-      sha256 "4d6b69f8a71765d7da02e9bba340122d780e6fddb75b714df76e7a4d47a513bb"
+      url "https://github.com/HelgeSverre/glue/releases/download/v0.13.0/glue-macos-arm64.tar.gz"
+      sha256 "22787d4c0c3dfac697a6cf96417d4d4870213f046fbb3ca9cabcdb353c42317d"
     end
     on_intel do
       odie "glue does not ship Intel Mac binaries. Apple Silicon (arm64) only."
@@ -16,12 +16,12 @@ class Glue < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/HelgeSverre/glue/releases/download/v0.12.0/glue-linux-x64.tar.gz"
-      sha256 "620f5429a4283caf9ff5e23a3ea6e139828e87e7ba168e8845482a0f6eb80a92"
+      url "https://github.com/HelgeSverre/glue/releases/download/v0.13.0/glue-linux-x64.tar.gz"
+      sha256 "cf65cbee3e2a50b15846e1b2d72a689dac0204aba4a472fc628a32e663090945"
     end
     on_arm do
-      url "https://github.com/HelgeSverre/glue/releases/download/v0.12.0/glue-linux-arm64.tar.gz"
-      sha256 "036e5fd672cf6e4b0bfcce8c14459a2c91e7ab325f1ecf4abfdb5e7b4f09264c"
+      url "https://github.com/HelgeSverre/glue/releases/download/v0.13.0/glue-linux-arm64.tar.gz"
+      sha256 "ec0d8c35b1cbffa8c9acbb6c98c170c54362b51235a54cd2047f50157eb318d8"
     end
   end
 
