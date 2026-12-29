@@ -1,6 +1,6 @@
 cask "malm" do
-  version "0.5.2"
-  sha256 "3e3638bf837004be428a42a0526ff05dbace733759a94dd85fa65c20538da913"
+  version "0.5.3"
+  sha256 "f8e3a59f92cf4f9ae1f57f364e473c869895d07d33f53df4603a933eb81db784"
 
   url "https://github.com/HelgeSverre/malm/releases/download/v#{version}/Malm-v#{version}-arm64.zip"
   name "Malm"
@@ -31,8 +31,13 @@ cask "malm" do
   ]
 
   caveats <<~EOS
-    Malm targets Qwen4-35B-A3B (UD-IQ4_XS split GGUF) on Apple Silicon.
-    Open Malm.app from Applications, or run the local server from the CLI:
+    Download Qwen4-35B-A3B (UD-IQ4_XS + vision, ~33 GB) before launching:
+      brew install hf
+      hf download unsloth/Qwen4-35B-A3B-GGUF \\
+        --include "UD-IQ4_XS/*.gguf" --include "mmproj-F16.gguf" \\
+        --local-dir "$HOME/Library/Application Support/Malm/models/Qwen4-35B-A3B"
+
+    Then launch Malm.app from Applications (`open -a Malm`), or run headless:
       malm serve --port 7420
   EOS
 end
